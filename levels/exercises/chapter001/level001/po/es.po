@@ -1,0 +1,275 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Spiders 1"
+msgstr "Arañas 1"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Kill three spiders with a small program."
+msgstr "Mata tres arañas con un pequeño programa."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Spider1"
+msgstr "Araña1"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Objective"
+msgstr "Objetivo"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "Write a small program to kill three spiders."
+msgstr "Escribe un pequeño programa que mate las tres arañas."
+
+#. type: \t; header
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "Procedure"
+msgstr "Procedimiento"
+
+#. type: Bullet: '1)'
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid "In order to program the bot, select it."
+msgstr "Para programar al bot, primero seleccionalo."
+
+#. type: Bullet: '2)'
+#: ../help/help.E.txt:6
+#, no-wrap
+msgid "The numbers 1 to 4 corresponding to the programs contained in the bot appear on the lower left-hand corner of your screen. Select the first line."
+msgstr "Los números del 1 al 4 corresponden a los programas del bot que aparecen en la esquina inferior izquierda. La primera es la solución, selecciona + para crear un segundo programa. No mires la solución hasta el final"
+
+#. type: Bullet: '3)'
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid "Click the button with the braces <button 22/>, and you will arrive in an editor where you can write the program."
+msgstr "Haz click en el botón llaves<button 22/> y se abrirá el editor donde escribir el programa."
+
+#. type: Bullet: '4)'
+#: ../help/help.E.txt:8
+#, no-wrap
+msgid "While you are writing the program, the key <format key><key help/></format> will display the text you are reading right now. When you have finished writing the program, click the \"OK\" button."
+msgstr "Cuando estes escribiendo el programa, la tecla <format key><key help/></format> te mostrará el texto que estas leyendo ahora mismo. Cuando hayas terminado de escribir el programa haz click en el botón \"OK\"."
+
+#. type: Bullet: '5)'
+#: ../help/help.E.txt:9
+#, no-wrap
+msgid "In order to execute the program, click the arrow button <button 21/>."
+msgstr "Para ejecutar el programa, click  en botón flecha <button 21/>."
+
+#. type: \t; header
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "Program"
+msgstr "Programa"
+
+#. type: Plain text
+#: ../help/help.E.txt:12
+#, no-wrap
+msgid "You must tell the bot exactly step by step what it must do in order to kill the three spiders. The bot understands only precise instructions, which it will execute one after another."
+msgstr "Debes darle al bot las ordenes paso a paso con lo que hacer para matar a las tres arañas. El bot comprende solo instrucciones precisas, las cuales se ejecutan en secuencia, una a una.."
+
+#. type: Plain text
+#: ../help/help.E.txt:14
+#, no-wrap
+msgid "When you click the braces button <button 22/> in order to write the program, a part of the program will already be there:"
+msgstr "Cuando hagas click en el botón llaves <button 22/>, una parte del programa que ya te aparecerá ahí:"
+
+#. type: Source code
+#: ../help/help.E.txt:16
+#, no-wrap
+msgid ""
+"extern void object::Spider1( )\n"
+"{\n"
+"\t\n"
+"\t<n/>write your program here ...<c/>\n"
+"\t\n"
+"}"
+msgstr ""
+"extern void object::Araña1( )\n"
+"{\n"
+"\t\n"
+"\t<n/>escribe tu programa aquí ...<c/>\n"
+"\t\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:23
+#, no-wrap
+msgid "Everything that is already written when you arrive in the editor must not be altered. Just introduce the necessary instructions at the cursor."
+msgstr "Todo lo que ya este ya escrito cuando entres al editor no debes cambiarlo por ahora. Solo introduce las instrucciones necesarias donde se encuentra el cursor(ratón)."
+
+#. type: Plain text
+#: ../help/help.E.txt:25
+#, no-wrap
+msgid "You will need the following instructions:"
+msgstr "Vas a necesitar las instrucciones:"
+
+#. type: Source code
+#: ../help/help.E.txt:27
+#, no-wrap
+msgid "aim(0);<n/>"
+msgstr "aim(0);<n/>"
+
+#. type: Plain text
+#: ../help/help.E.txt:28
+#, no-wrap
+msgid "<n/>Puts the cannon straight."
+msgstr "<n/>Apunta el cañón al frente del bot."
+
+#. type: Source code
+#: ../help/help.E.txt:30
+#, no-wrap
+msgid "turn();<n/>"
+msgstr "turn();<n/>"
+
+#. type: Plain text
+#: ../help/help.E.txt:31
+#, no-wrap
+msgid "<n/>Executes a rotation of a certain angle, given in brackets in degrees. For example <c/>turn(90);<n/> will turn the bot 90 degrees to the left, i.e. a quarter turn to the left. <c/>turn(-90);<n/> will turn the bot 90 degrees to the right (quarter turn right). Positive values turn left, negative values turn right. <c/>turn(180);<n/> will make the bot face in the opposite direction."
+msgstr "<n/>Ejecuta una rotación (gira) con un cierto ángulo, escrito entre paréntesis en grados. Por ejemplo, <c/>turn(90);<n/> gira 90 grados a la izquierda, o lo que es lo mismo un cuarto de vuelta a la izquierda. <c/>turn(-90);<n/> gira el bot 90 grados a la derecha (cuarto de vuelta a la derecha). Valores positivos giran a la izquierda, valores negativos giran a la derecha. <c/>turn(180);<n/> hará que el bot de media vuelta y apunte a lo que esta detrás suyo."
+
+#. type: Source code
+#: ../help/help.E.txt:33
+#, no-wrap
+msgid "fire(1);"
+msgstr "fire(1);"
+
+#. type: Plain text
+#: ../help/help.E.txt:34
+#, no-wrap
+msgid "<n/>Shoots the cannon. The number in brackets indicates the duration of the burst. In most cases, shoot a burst of 1 second."
+msgstr "<n/>Dispara el cañón. El número en paréntesis indica la duración de la ráfaga. En la mayoría de los casos, dispara una ráfaga de 1 segundo."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:37
+#, no-wrap
+msgid "put the cannon straight with <c/>aim(0);<n/>"
+msgstr "apunta el cañón al frente con <c/>aim(0);<n/>"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:38
+#, no-wrap
+msgid "shoot the spider straight ahead with <c/>fire(1);<n/>"
+msgstr "dispara a la araña que esta enfrente <c/>fire(1);<n/>"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:39
+#, no-wrap
+msgid "turn 90 degrees left with <code>turn(90)</code>"
+msgstr "gira 90 grados a la izquierda con <code>turn(90)</code>"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:40
+#, no-wrap
+msgid "shoot with <c/>fire(1);<n/>"
+msgstr "dispara otra vez <c/>fire(1);<n/>"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:41
+#, no-wrap
+msgid "etc."
+msgstr "etc."
+
+#. type: Plain text
+#: ../help/help.E.txt:43
+#, no-wrap
+msgid "Here is the program that does all this :"
+msgstr "Veamos el programa que hace todo esto :"
+
+#. type: Source code
+#: ../help/help.E.txt:45
+#, no-wrap
+msgid ""
+"extern void object::Spider1( )\n"
+"{\n"
+"\t\n"
+"\taim(0);\n"
+"\tfire(1);\n"
+"\tturn(90);\n"
+"\tfire(1);\n"
+"\t\n"
+"}"
+msgstr ""
+"extern void object::Araña1( )\n"
+"{\n"
+"\t\n"
+"\taim(0);\n"
+"\tfire(1);\n"
+"\tturn(90);\n"
+"\tfire(1);\n"
+"\t\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:55
+#, no-wrap
+msgid "It is up to you now to write the rest of the program!"
+msgstr "¡Te queda una araña, termina lo que queda del programa!"
+
+#. type: Plain text
+#: ../help/help.E.txt:57
+#, no-wrap
+msgid "If you have got a problem, you can always look at the solution: select the <code>Solution</code> program on the lower left-hand corner of the screen, and click the braces button <button 22/>. You can even execute the solution program with the arrow button <button 21/>."
+msgstr "Si despues de pensar mucho y probar combinaciones (la única forma de aprender), decides ver la solución: programa <code>Solution</code> en la esquina inferior izquierda, haz click en  botón paréntesis <button 22/>. Puedes ejecutar el programa de solución con el botón flecha <button 21/>."
+
+#. type: \t; header
+#: ../help/help.E.txt:59
+#, no-wrap
+msgid "Remarks"
+msgstr "Notas"
+
+#. type: Plain text
+#: ../help/help.E.txt:60
+#, no-wrap
+msgid "Be careful to write the instructions precisely, respecting lower and upper case letters."
+msgstr "Presta mucha atención a las faltas ortográficas, incluyendo mayúsculas y minúsculas al escribir las instrucciones."
+
+#. type: Plain text
+#: ../help/help.E.txt:62
+#, no-wrap
+msgid "Always write one instruction per line, finishing each line with a semicolon."
+msgstr "Siempre escribe una instrucción por línea, terminando cuando sea necesario con un punto y coma, que es casi siempre."
+
+#. type: Plain text
+#: ../help/help.E.txt:64
+#, no-wrap
+msgid "In case your program does not do exactly what you wanted, you can put the bot back at the starting point with the <button 59/> button. You can also start over again from the beginning (hit the \"Esc\" key, then click \"Restart\"). The program you have written will not be lost."
+msgstr "En caso de que tu programa no haga exactamente lo que quieres, puedes poner al bot de vuelta al punto inicial con el botón <button 59/>. También puedes empezar de nuevo todo el ejercicio, reiniciando el nivel (pulsa la tecla \"Esc\" y click en \"Reiniciar\"). El programa que hayas escrito no se perdera."
+
+#. type: Plain text
+#: ../help/help.E.txt:66
+#, no-wrap
+msgid "<format key><key help/></format> allows you to review these instructions at all times."
+msgstr "<format key><key help/></format> te permite revisar estas instrucciones en cualquier momento."
+
+#. type: Plain text
+#: ../help/help.E.txt:36
+#, no-wrap
+msgid "Let us see the beginning of the program:"
+msgstr "Veamos el programa:"

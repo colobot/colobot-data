@@ -1,0 +1,91 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Crazy bot 2"
+msgstr "Bot loco 2"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Use the radar to put some order into a big mess left behind by a crazy bot."
+msgstr "Usa el radar para ordenar el desastre dejado por el bot loco."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Radar"
+msgstr "Radar"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "In this exercise, a \"crazy bot\" places many <a object|waypoint>blue crosses</a> on the ground. Just try to find them all."
+msgstr "En este ejercicio, un \"bot loco\" coloca muchas <a object|waypoint>cruces azules</a> en el piso. Intenta encontrarlas todas."
+
+#. type: \b; header
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "Useful instructions"
+msgstr "Instrucciones útiles"
+
+#. type: Plain text
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid ""
+"<code><a cbot|radar>radar</a></code> to detect the blue crosses (category <code><a object|waypoint>WayPoint</a></code>)\n"
+"<code><a cbot|direct>direction</a></code> to calculate a direction\n"
+"<code><a cbot|if>if</a></code> to test a condition\n"
+"<code><a cbot|motor>motor</a></code> to set the motor speeds"
+msgstr ""
+"<code><a cbot|radar>radar</a></code> para detectar las cruces azules (categoría <code><a object|waypoint>WayPoint</a></code>)\n"
+"<code><a cbot|direct>direction</a></code> para calcular la dirección\n"
+"<code><a cbot|if>if</a></code> para comprobar que una condición se cumple\n"
+"<code><a cbot|motor>motor</a></code> para cambiar la velocidad del bot"
+
+#. type: \t; header
+#: ../help/help.E.txt:10
+#, no-wrap
+msgid "Remark"
+msgstr "Comentario"
+
+#. type: Plain text
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "Do not wait too long, because the crazy bot gets down to work immediately. Fortunately, as long as you are in the program editor, the game will pause."
+msgstr "No vayas despacio, porque el bot loco se pone a dejar cruces inmediatamente. Afortunadamente, con el editor de programación abierto el juego se pausa"
+
+#. type: \t; header
+#: ../help/help.E.txt:13
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:14
+#, no-wrap
+msgid "<a cbot>Programming</a>, <a cbot|type>types</a> and <a cbot|category>categories</a>."
+msgstr "<a cbot>Programación</a>, <a cbot|type>tipos</a> y <a cbot|category>categorías</a>."

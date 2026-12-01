@@ -1,0 +1,261 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Mover 3"
+msgstr "Cargador 3"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Convert some titanium ore to titanium cubes."
+msgstr "Convierte algunos minerales de titanio en cubos de titanio."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Mover"
+msgstr "Cargador"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "Convert some <a object|titanore>titanium ore</a> to <a object|titan>titanium cubes</a>, then drop 2 titanium cubes on the pads whose coordinates are:"
+msgstr "Convierte algunos <a object|titanore>min. de titanio</a> a <a object|titan>cubos de titanio</a> y suelta 2 cubos de titanio en las plataformas cuyas coordenadas son:"
+
+#. type: Plain text
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid ""
+"\tx=10, y=-60\n"
+"\tx=10, y=-65"
+msgstr ""
+"\tx=10, y=-60\n"
+"\tx=10, y=-65"
+
+#. type: Image filename
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid "derrick"
+msgstr "perforadora"
+
+#. type: Plain text
+#: ../help/help.E.txt:8
+#, no-wrap
+msgid "The <a object|derrick>derrick</a> extracts titanium ore from the subsoil; you just have to pick it up."
+msgstr "La <a object|derrick>perforadora</a> extrae el mineral de titanio del subsuelo; solo tienes que recogerlo."
+
+#. type: Image filename
+#: ../help/help.E.txt:10
+#, no-wrap
+msgid "convert"
+msgstr "convertir"
+
+#. type: Plain text
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "The <a object|convert>converter</a> converts titanium ore to titanium cubes. Just drop the titanium ore on the platform, move backward, and wait until it has been converted."
+msgstr "El <a object|convert>convertidor</a> convierte mineral de titanio en cubos de titanio. Solo suelta el mineral de titanio de la plataforma, muévete hacia atrás y espera hasta que sea convertido."
+
+#. type: \b; header
+#: ../help/help.E.txt:13
+#, no-wrap
+msgid "General principle"
+msgstr "Principio general"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:15
+#, no-wrap
+msgid "Wait until there is some titanium ore."
+msgstr "Espera hasta que haya algún mineral de titanio."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:16
+#, no-wrap
+msgid "Go to the titanium ore."
+msgstr "Ve al mineral de titanio."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:17
+#, no-wrap
+msgid "Pick it up."
+msgstr "Recógelo."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:18
+#, no-wrap
+msgid "Go to converter."
+msgstr "Ve al convertidor."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:19
+#, no-wrap
+msgid "Drop the titanium ore."
+msgstr "Suelta el mineral de titanio."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:20
+#, no-wrap
+msgid "Move back 2.5 meters."
+msgstr "Muévete 2.5 metros hacia atrás."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:21
+#, no-wrap
+msgid "Wait until there is a titanium cube."
+msgstr "Espera hasta que haya un cubo de titanio."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:22
+#, no-wrap
+msgid "Pick up the titanium cube."
+msgstr "Recoge el cubo de titanio."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:23
+#, no-wrap
+msgid "Go to the platform."
+msgstr "Ve a la plataforma."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:24
+#, no-wrap
+msgid "Drop the titanium cube."
+msgstr "Suelta el cubo de titanio."
+
+#. type: \b; header
+#: ../help/help.E.txt:26
+#, no-wrap
+msgid "The program"
+msgstr "El programa"
+
+#. type: Plain text
+#: ../help/help.E.txt:27
+#, no-wrap
+msgid ""
+"A <code><a cbot|for>for</a></code> loop allows you to repeat 2 times all the instructions.\n"
+"The titanium ore is not available immediately. You will have to wait until the derrick extracts it. Use a <code><a cbot|do>do</a></code> loop, as follows:"
+msgstr ""
+"Un bucle <code><a cbot|for>for</a></code> te permite repetir 2 veces todas las instrucciones.\n"
+"El mineral de titano no esta disponible inmediatamente. Tendrás que esperar hasta que la perforadora lo extraiga. Usa un bucle <code><a cbot|do>do</a></code> como se muestra:"
+
+#. type: Source code
+#: ../help/help.E.txt:30
+#, no-wrap
+msgid ""
+"do\n"
+"{\n"
+"\tobj = radar(TitaniumOre);\n"
+"}\n"
+"while ( obj == null );"
+msgstr ""
+"do\n"
+"{\n"
+"\tobj = radar(TitaniumOre);\n"
+"}\n"
+"while ( obj == null );"
+
+#. type: Plain text
+#: ../help/help.E.txt:36
+#, no-wrap
+msgid ""
+"After the loop (when the radar has found one titanium ore), you can go to its location <code>obj.position</code> with the instruction <code><a cbot|goto>goto</a></code>. Use the instruction <code><a cbot|grab>grab</a></code> to grab the titanium ore.\n"
+"Use the following instruction in order to find the converter:"
+msgstr ""
+"Trás el bucle (cuando el radar ha encontrado mineral de titanio), puedes ir a su localización <code>obj.position</code> con la instrucción <code><a cbot|goto>goto</a></code>. Usa la instrucción <code><a cbot|grab>grab</a></code> para recoger el mineral de titanio.\n"
+"Usa la instrucción siguiente para encontrar la perforadora:"
+
+#. type: Source code
+#: ../help/help.E.txt:39
+#, no-wrap
+msgid "obj = radar(Converter);"
+msgstr "obj = radar(Converter);"
+
+#. type: Plain text
+#: ../help/help.E.txt:41
+#, no-wrap
+msgid ""
+"After you dropped the ore on the converter, move back 2.5 meters with <code><a cbot|move>move</a>(-2.5)</code>.\n"
+"A second <code>do</code> loop allows you to wait until the titanium cube is available. You must limit the range of the radar to 5m, otherwise you would immediately find the titanium cube that you already dropped on a pad:"
+msgstr ""
+"Trás soltar el mineral en el convertidor, muévete hacia atrás 2.5 metros con <code><a cbot|move>move</a>(-2.5)</code>.\n"
+"Un segundo bucle <code>do</code> te permite esperar hasta que el cubo de titanio este disponible. Debes limitar el rango del radar a 5m, de otra forma inmediatamente encontrarás el cubo de titanio que soltarás en una plataforma:"
+
+#. type: Source code
+#: ../help/help.E.txt:44
+#, no-wrap
+msgid ""
+"do\n"
+"{\n"
+"\tobj = radar(Titanium, 0, 360, 0, 5);\n"
+"}\n"
+"while ( obj == null );"
+msgstr ""
+"do\n"
+"{\n"
+"\tobj = radar(Titanium, 0, 360, 0, 5);\n"
+"}\n"
+"while ( obj == null );"
+
+#. type: Plain text
+#: ../help/help.E.txt:50
+#, no-wrap
+msgid "The <code>x</code> coordinates of the 2 pads are all equal to 10. The <code>y</code> coordinates are respectively -60 and -65. The most efficient way to get the coordinates of the pads is to use the value of <code>i</code> of the <code>for</code> loop that will take successively the values 0 and 1:"
+msgstr "La coordenada <code>x</code> de las 2 plataformas son iguales a 10. Las coordenadas <code>y</code> son respectivamente -60 y -65. La forma más eficiente de obtener las coordenadas de las plataformas es usar el valor de <code>i</code> del bucle <code>for</code> encontrará los valores 0 y 1:"
+
+#. type: Source code
+#: ../help/help.E.txt:52
+#, no-wrap
+msgid ""
+"dest.x = 10;\n"
+"dest.y = -60-5*i;"
+msgstr ""
+"dest.x = 10;\n"
+"dest.y = -60-5*i;"
+
+#. type: Plain text
+#: ../help/help.E.txt:55
+#, no-wrap
+msgid "It is up to you to finish the program..."
+msgstr "Queda para tí terminar el programa..."
+
+#. type: \t; header
+#: ../help/help.E.txt:57
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:58
+#, no-wrap
+msgid "<a cbot>Programming</a>, <a cbot|type>types</a> and <a cbot|category>categories</a>."
+msgstr "<a cbot>Programación</a>, <a cbot|type>tipos</a> y <a cbot|category>categorías</a>."
+
+#. type: Plain text
+#: ../help/help.E.txt:14
+#, no-wrap
+msgid "Repeat two times :"
+msgstr "Repite dos veces :"

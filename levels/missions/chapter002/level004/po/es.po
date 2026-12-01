@@ -1,0 +1,213 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Black Box"
+msgstr "Caja Negra"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Discover crucial information left behind by the first expedition."
+msgstr "Descubre que información nos dejo la primera expedición."
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "From Mission Control"
+msgstr "De Control de Misión"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "We have no way of being sure where the previous expedition was headed when it left the Moon surface nor why it chose to go wherever it was going."
+msgstr "No sabemos hacia cuando la anterior expedición abandono la luna o hacia donde se dirigió."
+
+#. type: Plain text
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "Locate the <a object|bbox>black box</a> they must have left behind and bring it back aboard your ship. The black box should contain the coordinates of the next planet the expedition was planning to visit."
+msgstr "Localiza la <a object|bbox>caja negra</a> que deberian haber dejado antes de partir y tráela a tu nave. La caja negra contendra las coordenadas del destino que la expedición eligió como primer objetivo."
+
+#. type: Plain text
+#: ../help/help.E.txt:6
+#, no-wrap
+msgid "Your bot's <a object|power>power cells</a> are almost entirely empty. Recharging them should be your priority. The observation satellite in orbit indicates that the subsoil in this particular area is loaded with energy. You should therefore be able to build a functional <a object|station>power station</a> on any flat surface."
+msgstr "Construye en primer lugar un convertidor, a continuación, las <a object|power>baterías</a> del bot estan un poco descargadas. Recargarlas debe ser la prioridad. El satélite en órbita nos ha indicado que del subsuelo de esta zona se puede extraer energía. Deberias ser capaz de construir una <a object|station>estación de recarga</a> funcional en cualquier superficie alrededor de la nave."
+
+#. type: Plain text
+#: ../help/help.E.txt:8
+#, no-wrap
+msgid "We have developed a program that will recharge the <a object|power>power cell</a> of a bot. Refer to the program page of your SatCom <button 53/>."
+msgstr "Hemos desarrollado un programa que ordenará recargar a un bot su  <a object|power>batería</a>. Mira el programa en tu SatCom <button 53/>."
+
+#. type: \b; header
+#: ../help/help.E.txt:10
+#, no-wrap
+msgid "Procedure"
+msgstr "Procedimiento"
+
+#. type: Bullet: '1)'
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "You first need to build a <a object|convert>converter</a> that converts the chunks of titanium ore already in your possession into usable <a object|titan>titanium cubes</a>."
+msgstr "Primero necesitas construir un <a object|convert>convertidor</a> que transforme los trozos de mineral de titanio en <a object|titan>cubos de titanio</a>."
+
+#. type: Bullet: '2)'
+#: ../help/help.E.txt:12
+#, no-wrap
+msgid "You should then build both a <a object|station>power station</a> and a <a object|radar>radar</a> which will indicate the location of the black box on your mini map."
+msgstr "Deberias construir una <a object|station>estación de recarga</a> y un <a object|radar>radar</a> para encontrar la ubicación de la caja negra en tu minimapa."
+
+#. type: Bullet: '3)'
+#: ../help/help.E.txt:13
+#, no-wrap
+msgid "With your power cells fully charged, retrieve the black box. It needs to be placed on the <a object|base>spaceship</a> platform for you to be able to take off."
+msgstr "Con las baterías plenamente recargadas, recupera la caja negra. Necesitas colocarla en la plataforma de tu <a object|base>nave espacial</a> antes de poder despegar."
+
+#. type: Plain text
+#: ../help/help.E.txt:15
+#, no-wrap
+msgid "<format key><key help/></format> allows you to review these instructions at all times on your personal SatCom <button 63/>."
+msgstr "<format key><key help/></format> te permite revisar estas instrucciones en cualquier momento en tu SatCom personal <button 63/>."
+
+#. type: \t; header
+#: ../help/help.E.txt:17 ../help/soluce.E.txt:18
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:18
+#, no-wrap
+msgid "<a command>Controls</a> and <a cbot>CBOT Language</a>"
+msgstr "<a command>Controles</a> y <a cbot>Lenguaje CBOT</a>"
+
+#. type: \b; header
+#: ../help/report.E.txt:1
+#, no-wrap
+msgid "Satellite Report"
+msgstr "Informe Satelital"
+
+#. type: Plain text
+#: ../help/report.E.txt:2
+#, no-wrap
+msgid "Currently in a geo-stationary orbit of the Moon."
+msgstr "Actualmente en órbita geoestacionaria de la Luna."
+
+#. type: Source code
+#: ../help/report.E.txt:4
+#, no-wrap
+msgid "-> SURFACE<c/>"
+msgstr "-> SUPERFICIE<c/>"
+
+#. type: Plain text
+#: ../help/report.E.txt:5
+#, no-wrap
+msgid ""
+"\\tab;Temperature:      -38.2°C\n"
+"\\tab;Atmosphere:       none\n"
+"\\tab;Wind:             0.0 mps\n"
+"\\tab;Titanium ore:     none\n"
+"\\tab;Uranium ore:      none"
+msgstr ""
+"\\tab;Temperatura:      -38.2C\n"
+"\\tab;Atmósfera:        ninguna\n"
+"\\tab;Viento:           0.0 mps\n"
+"\\tab;Min. Titanio:     ninguno\n"
+"\\tab;Min. Uranio:      ninguno"
+
+#. type: Source code
+#: ../help/report.E.txt:11
+#, no-wrap
+msgid "-> SUBSOIL<c/>"
+msgstr "-> SUBSUELO<c/>"
+
+#. type: Plain text
+#: ../help/report.E.txt:12
+#, no-wrap
+msgid ""
+"\\tab;Energy source:    everywhere\n"
+"\\tab;Titanium ore:     none\n"
+"\\tab;Uranium ore:      none"
+msgstr ""
+"\\tab;Fuente de Energía:   en todas partes\n"
+"\\tab;Min. Titanio:        ninguno\n"
+"\\tab;Min. Uranio:         ninguno"
+
+#. type: \b; header
+#: ../help/soluce.E.txt:1
+#, no-wrap
+msgid "Walkthrough"
+msgstr "Guía"
+
+#. type: Bullet: '1)'
+#: ../help/soluce.E.txt:2
+#, no-wrap
+msgid "Build a converter <button 162/> with the only titanium cube available."
+msgstr "Construye un convertidor <button 162/> con el cubo de titanio disponible."
+
+#. type: Bullet: '2)'
+#: ../help/soluce.E.txt:4
+#, no-wrap
+msgid "Deposit one chunk of titanium ore at a time at the center of the platform and let the converter do the rest."
+msgstr "Deposita un trozo de mineral de titanio en el centro de la plataforma y deja que el convertido se encargue de ello."
+
+#. type: Bullet: '3)'
+#: ../help/soluce.E.txt:6
+#, no-wrap
+msgid "Build a power station <button 164/> with one of the newly converted titanium cubes."
+msgstr "Contruye una estación de recarga <button 164/> con uno de los cubos de titanio recien convertidos."
+
+#. type: Bullet: '4)'
+#: ../help/soluce.E.txt:8
+#, no-wrap
+msgid "If you don't feel like looking for the black box yourself, build a radar <button 168/> and the box will appear on your mini map somewhere north of your present location, at the bottom of a crater, next to a few derelict spacecraft and debris from the previous expedition."
+msgstr "Si no te apetece buscar la caja negra por ti mismo, construye un radar <button 168/> y la caja aparecerá en tu minimapa en algún lugar del norte de tu actual ubicación, en el fondo de un crater, próximo a varios derelictos y restos de la expedición previa."
+
+#. type: Bullet: '5)'
+#: ../help/soluce.E.txt:10
+#, no-wrap
+msgid "Place the grabbers at the center of the power station platform to recharge them. The cells should still have a little power left in them, just enough to radio-control the bots onto the platform."
+msgstr "Coloca los cargadores en el centro de la plataforma de la estación de recarga para recargarlos. Las baterías deben tener poca energía, lo suficiente para ordenar mediante radiocontrol a los bots que vayan a la plataforma."
+
+#. type: Bullet: '6)'
+#: ../help/soluce.E.txt:12
+#, no-wrap
+msgid "Radio-control the winged grabber to the black box and back."
+msgstr "Por radiocontrol controla al cargador volador que recupere la caja negra y la traiga de vuelta."
+
+#. type: Bullet: '7)'
+#: ../help/soluce.E.txt:14
+#, no-wrap
+msgid "Gather both grabbers and the black box onto the spaceship platform and climb on board yourself."
+msgstr "Lleva ambos cargadores y la caja negra a la plataforma de la nave espacial y subete en ella."
+
+#. type: Bullet: '8)'
+#: ../help/soluce.E.txt:16
+#, no-wrap
+msgid "Take off."
+msgstr "Despegar."
+
+#. type: Plain text
+#: ../help/soluce.E.txt:19
+#, no-wrap
+msgid "<a command>Controls</a>"
+msgstr "<a command>Controles</a>"

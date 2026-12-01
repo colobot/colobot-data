@@ -1,0 +1,181 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Remote control #1"
+msgstr "Control Remoto #1"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Remote control a robot using an information exchange post, so it will transport uranium ore."
+msgstr "Controla remotamente un robot usando información del intercambiador, para que transporte mineral de uranio."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "remote"
+msgstr "remoto"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid ""
+"Remote control a robot using an <a object|exchange>information exchange post</a>, so it will transport <a object|uranore>uranium ore</a>.\n"
+"The main actors of this exercise are:"
+msgstr ""
+"Control remoto de un robot usando un <a object|exchange>intercambiador</a>, para que transporte <a object|uranore>min. de uranio</a>.\n"
+"Los principales actores de este ejercicio son:"
+
+#. type: Bullet: '1)'
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid "A <a object|botsr>sniffer</a> (can't carry anything)."
+msgstr "Un <a object|botsr>rastreador</a> (no puede cargar nada)."
+
+#. type: Bullet: '2)'
+#: ../help/help.E.txt:6
+#, no-wrap
+msgid "An <a object|exchange>information exchange post</a> that receives information from a sender and then transmits it to a receiver."
+msgstr "Un <a object|exchange>intercambiador</a> que recibe información de un emisor y lo transmite a un receptor."
+
+#. type: Bullet: '3)'
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid "A <a object|botgr>grabber</a> which waits for orders from the exchange post. You have no way control this robot directly."
+msgstr "Un <a object|botgr>cargador</a> que espera por ordenes de un intercambiador. No tienes forma de controlar este robot directamente."
+
+#. type: Image filename
+#: ../help/help.E.txt:9
+#, no-wrap
+msgid "tremot1a"
+msgstr "tremot1a"
+
+#. type: Plain text
+#: ../help/help.E.txt:10
+#, no-wrap
+msgid "An information exchange post stores \"name/value\" couples. To control the \"slave\" robot we use just one couple:"
+msgstr "Un intercambiador almacena parejas de \"nombre/valor\". Para controlar al robot \"esclavo\" simplemente usamos una pareja:"
+
+#. type: Plain text
+#: ../help/help.E.txt:12
+#, no-wrap
+msgid "    name=\"order\", valuer=order number"
+msgstr "    name=\"order\", valuer=order number"
+
+#. type: Plain text
+#: ../help/help.E.txt:16
+#, no-wrap
+msgid ""
+"    1 -> grab();     // take an object\n"
+"    2 -> drop();     // drop an object\n"
+"    3 -> move(10);   // move 10 meters forward\n"
+"    4 -> move(-10);  // move 10 meters backwards"
+msgstr ""
+"    1 -> grab();     // coger un objeto\n"
+"    2 -> drop();     // soltar un objeto\n"
+"    3 -> move(10);   // moverse 10 metros hacia adelante\n"
+"    4 -> move(-10);  // moverse 10 metros hacia atrás"
+
+#. type: Plain text
+#: ../help/help.E.txt:21
+#, no-wrap
+msgid ""
+"To instruct the slave to move forward 10 meters all you have to do is:\n"
+"<c/><s/>\t<a cbot|send>send</a>(\"order\", 3, 100);  // order 3 -> \"move(10)\""
+msgstr ""
+"Para instruir al esclavo que se mueva 10 metros hacia adelante todo lo que tienes hacer es:\n"
+"<c/><s/>\t<a cbot|send>send</a>(\"order\", 3, 100);  // orden 3 -> \"move(10)\""
+
+#. type: Plain text
+#: ../help/help.E.txt:24
+#, no-wrap
+msgid ""
+"After the send instruction we wait for 5 seconds to be sure the move is done.\n"
+"<c/><s/>\t<a cbot|wait>wait</a>(5);"
+msgstr ""
+"Trás la instrucción enviar esperamos 5 segundos que que el bot haga el movimiento.\n"
+"<c/><s/>\t<a cbot|wait>wait</a>(5);"
+
+#. type: Plain text
+#: ../help/help.E.txt:27
+#, no-wrap
+msgid "Remark: There is a better way for waiting the order has been executed, but we'll see this later in exercise \"Remote Control #2\"."
+msgstr "Nota: Hay una mejor forma de esperar por la ejecución de la orden, pero lo veremos en el próximo de ejercicio de \"Control Remoto #2\"."
+
+#. type: Plain text
+#: ../help/help.E.txt:29
+#, no-wrap
+msgid "To finish the exercise you must:"
+msgstr "Para terminar el ejercicio debes:"
+
+#. type: Bullet: '1)'
+#: ../help/help.E.txt:31
+#, no-wrap
+msgid "Take the uranium ore"
+msgstr "Coger el mineral de uranio"
+
+#. type: Bullet: '2)'
+#: ../help/help.E.txt:32
+#, no-wrap
+msgid "Move forward by 10 meters"
+msgstr "Moverte 10 metros hacia adelante"
+
+#. type: Bullet: '3)'
+#: ../help/help.E.txt:33
+#, no-wrap
+msgid "Drop the uranium ore"
+msgstr "Soltar el mineral de uranio"
+
+#. type: Bullet: '4)'
+#: ../help/help.E.txt:34
+#, no-wrap
+msgid "Move backwards by 10 meters"
+msgstr "Moverte hacia atrás 10 metros"
+
+#. type: Plain text
+#: ../help/help.E.txt:36
+#, no-wrap
+msgid "It's up to you to write the program."
+msgstr "Queda pendiente que escribas el programa."
+
+#. type: \t; header
+#: ../help/help.E.txt:38
+#, no-wrap
+msgid "See also"
+msgstr "Veáse también"
+
+#. type: Plain text
+#: ../help/help.E.txt:39
+#, no-wrap
+msgid "<a cbot>Programming</a>, <a cbot|type>types</a> and <a cbot|category>categories</a>."
+msgstr "<a cbot>Programación</a>, <a cbot|type>tipos</a> y <a cbot|category>categorías</a>."
+
+#. type: Plain text
+#: ../help/help.E.txt:14
+#, no-wrap
+msgid "The slave robot understands following orders:"
+msgstr "El robot esclavo comprende las siguientes ordenes:"
