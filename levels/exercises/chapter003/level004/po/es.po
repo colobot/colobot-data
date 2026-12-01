@@ -1,0 +1,169 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Exchange posts 1"
+msgstr "Intercambiadores 1"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Collect valuable information from information exchange posts."
+msgstr "Recolecta la información valiosa de los intercambiadores de información."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Info"
+msgstr "Info"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid ""
+"Several <a object|exchange>information exchange posts</a> stand in the middle of a <a object|mine>mine</a> field. When the bot is close enough to an exchange post, it can read the information that it contains. Every exchange post contains the angle of the rotation that must be performed in order to reach the next exchange post, without touching a <a object|mine>mine</a>.\n"
+"The exchange posts are distant 20m from each other."
+msgstr ""
+"Varias <a object|exchange>informaciones del intercambiador</a> permanecen en medio de un campo de <a object|mine>minas</a>. Cuando el bot se acerca lo suficiente a un intercambiador, puede leer la información que contiene. Cada intercambiador contiene el ángulo de la rotación que debe ser ejecutado para alcanzar el próximo intercambiador, sin tocar una <a object|mine>mina</a>.\n"
+"Los intercambiadores estan separados a una distancia de 20m entre ellos."
+
+#. type: \b; header
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid "General principe"
+msgstr "Principio General"
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid "Move 20m forward."
+msgstr "Moverse 20m hacia adelante."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:8
+#, no-wrap
+msgid "Read the direction of the next <a object|exchange>information exchange post</a>."
+msgstr "Lee la dirección del próximo <a object|exchange>intercambiador</a>."
+
+#. type: Bullet: 'o'
+#: ../help/help.E.txt:9
+#, no-wrap
+msgid "Execute the necessary rotation."
+msgstr "Ejecuta la rotación necesaria."
+
+#. type: Image filename
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "tinfo1"
+msgstr "tinfo1"
+
+#. type: Plain text
+#: ../help/help.E.txt:12
+#, no-wrap
+msgid "In order to repeat the steps above, use a <code><a cbot|for>for</a></code> loop, as we saw it before."
+msgstr "Para repetir los pasos anteriores, usa un bucle <code><a cbot|for>for</a></code> como vistes en el anterior ejercicio."
+
+#. type: Source code
+#: ../help/help.E.txt:13
+#, no-wrap
+msgid "<c/>\tfor ( int i=0 ; i<5 ; i=i+1 )"
+msgstr "<c/>\tfor ( int i=0 ; i<5 ; i=i+1 )"
+
+#. type: Plain text
+#: ../help/help.E.txt:15
+#, no-wrap
+msgid "Move forward with the instruction <c/>move(20);<n/>."
+msgstr "Moverse adelante con la instrucción <c/>move(20);<n/>."
+
+#. type: Plain text
+#: ../help/help.E.txt:17
+#, no-wrap
+msgid ""
+"Use the instruction <c/><a cbot|receive>receive</a>(\"Direction\");<n/> in order to read the information contained in the <a object|exchange>exchange post</a>. This is of course possible only when the bot is close enough to the exchange post.\n"
+"You will need a <a cbot|var>variable</a> to contain the value retrieved from the exchange post. Let us call it <code>dir</code>; you must declare it with the following line:"
+msgstr ""
+"Usa la instrucción <c/><a cbot|receive>receive</a>(\"Direction\");<n/> para leer la información contenida en el <a object|exchange>intercambiador</a>. Esto es por supuesto posible cuando el bot esta lo suficientemente cerca del intercambiador.\n"
+"Necesitarás una <a cbot|var>variable</a> que contenga el valor recuperado del intercambiador. Llamémosla <code>direccion</code>; debes declararla con la siguiente línea:"
+
+#. type: Source code
+#: ../help/help.E.txt:19
+#, no-wrap
+msgid "<c/>\tfloat  dir;"
+msgstr "<c/>\tfloat  direccion;"
+
+#. type: Plain text
+#: ../help/help.E.txt:21
+#, no-wrap
+msgid "Then retrieve the rotation angle from the exchange post, and put it into the variable:"
+msgstr "A continuación recupera el ángulo de rotación del intercambiador y guardalo en la variable:"
+
+#. type: Source code
+#: ../help/help.E.txt:22
+#, no-wrap
+msgid "<c/>\tdir = receive(...);"
+msgstr "<c/>\tdir = receive(...);"
+
+#. type: Plain text
+#: ../help/help.E.txt:24
+#, no-wrap
+msgid "Then you can execute the rotation:"
+msgstr "A continuación ejecuta la rotación:"
+
+#. type: Source code
+#: ../help/help.E.txt:25
+#, no-wrap
+msgid "<c/>\tturn(dir);"
+msgstr "<c/>\tturn(dir);"
+
+#. type: \b; header
+#: ../help/help.E.txt:27
+#, no-wrap
+msgid "Remark"
+msgstr "Nota"
+
+#. type: Plain text
+#: ../help/help.E.txt:28
+#, no-wrap
+msgid "You can click on an <a object|exchange>information exchange post</a> in order to read what information it contains. In this exercise, every exchange post contains only one value called <code>\"Direction\"</code>, but it can contain up to 10 different values, as you will see in some of the following exercises."
+msgstr "Puedes hacer click en un <a object|exchange>intercambiador</a> para leer que información contiene. En este ejercicio, cada intercambiador contiene solo un valor de llamado <code>\"Direction\"</code>pero puede contener hasta 10 valores diferentes, como verás en los siguientes ejercicios."
+
+#. type: \t; header
+#: ../help/help.E.txt:30
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:31
+#, no-wrap
+msgid "<a cbot>Programming</a>, <a cbot|type>types</a> and <a cbot|category>categories</a>."
+msgstr "<a cbot>Programación</a>, <a cbot|type>tipos</a> y <a cbot|category>categorías</a>."
+
+#. type: Plain text
+#: ../help/help.E.txt:6
+#, no-wrap
+msgid "Repeat 5 times :"
+msgstr "Repetir 5 veces :"

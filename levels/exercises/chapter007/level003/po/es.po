@@ -1,0 +1,385 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Remote control #5"
+msgstr "Control remoto #5"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Remote control a bot without using an information exchange post by storing the orders."
+msgstr "Control remoto de un bot sin usar un intercambiador para almacenar las ordenes."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Remote5"
+msgstr "Remote5"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Exercise"
+msgstr "Ejercicio"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "Remote control a slave robot without using an <a object|exchange>information exchange post</a>. The robot should pass over the 6 blue crosses. "
+msgstr "Controla remotamente un robot esclavo sin usar un <a object|exchange>intercambiador</a>. El robot deberá pasar por encima de las 6 cruces azules. "
+
+#. type: Bullet: '1)'
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid "The <a object|botgr>wheeled grabber</a> without an energy pack and therefore immobile. This is the master you should program so it will transmit orders to the slave."
+msgstr "El <a object|botgr>cargador rodante</a> no tiene batería y por tanto no se puede mover. Este es el maestro que debes programar para que transmita las ordenes al esclavo."
+
+#. type: Bullet: '2)'
+#: ../help/help.E.txt:6
+#, no-wrap
+msgid "The slave <a object|bottr>practice bot</a> which is already programmed and just waits for orders from the master."
+msgstr "El esclavo <a object|bottr>bot de práctica</a> ya ha sido programas y esta esperando ordenes de su maestro."
+
+#. type: Plain text
+#: ../help/help.E.txt:8
+#, no-wrap
+msgid "The orders shall be stored, so the master will be able to transmit several orders without waiting for each order being processed. We use an <a cbot|array>array</a> for this purpose."
+msgstr "Las ordenes deben ser guardadas, para que el maestro sea capaz de transmitir varias ordenes sin esperar a que cada orden sea procesada. Usaremos un <a cbot|array>array</a> para este propósito."
+
+#. type: \b; header
+#: ../help/help.E.txt:10
+#, no-wrap
+msgid "The slave"
+msgstr "El esclavo"
+
+#. type: Plain text
+#: ../help/help.E.txt:11
+#, no-wrap
+msgid "First of all we must understand how the program of the slave works. The <a cbot|class>class</a> <code>order</code> contains two members: <code>m_type</code> is the order to execute (move or turn) and <code>m_param</code> is the distance to move or the rotation angle:"
+msgstr "Primero, antes de hacer algo, debemos comprender como el programa del esclavo funciona. La <a cbot|class>class</a> <code>order</code> contiene dos miembros: <code>m_type</code> es la orden a ejecutar (mover o girar) y <code>m_param</code> es la distancia a mover o el  ángulo a rotar:"
+
+#. type: Plain text
+#: ../help/help.E.txt:13
+#, no-wrap
+msgid "<c/><s/><a cbot|public>public</a> <a cbot|class>class</a> order"
+msgstr "<c/><s/><a cbot|public>public</a> <a cbot|class>class</a> order"
+
+#. type: Source code
+#: ../help/help.E.txt:14
+#, no-wrap
+msgid ""
+"{\n"
+"\t<a cbot|int>int</a>    m_type;\n"
+"\t<a cbot|float>float</a>  m_param;\n"
+"}"
+msgstr ""
+"{\n"
+"\t<a cbot|int>int</a>    m_type;\n"
+"\t<a cbot|float>float</a>  m_param;\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:21
+#, no-wrap
+msgid "<c/><s/>{"
+msgstr "<c/><s/>{"
+
+#. type: Source code
+#: ../help/help.E.txt:22
+#, no-wrap
+msgid "\t<a cbot|static>static</a> <a cbot|private>private</a> order m_fifo[] = null;"
+msgstr "\t<a cbot|static>static</a> <a cbot|private>private</a> order m_fifo[] = null;"
+
+#. type: Plain text
+#: ../help/help.E.txt:24
+#, no-wrap
+msgid "The <code>put</code> method will be used by the master robot for transmitting an order. The order will simply be added at the end of the <code>m_fifo</code> array:"
+msgstr "El método <code>put</code> será usado por el robot maestro para transmitir una orden. La orden solo se añade al final del array <code>m_fifo</code>:"
+
+#. type: Plain text
+#: ../help/help.E.txt:26
+#, no-wrap
+msgid "<c/><s/>\t<a cbot|synchro>synchronized</a> void put(order a)"
+msgstr "<c/><s/>\t<a cbot|synchro>synchronized</a> void put(order a)"
+
+#. type: Source code
+#: ../help/help.E.txt:27
+#, no-wrap
+msgid ""
+"\t{\n"
+"\t\tm_fifo[sizeof(m_fifo)] = a;\n"
+"\t}"
+msgstr ""
+"\t{\n"
+"\t\tm_fifo[sizeof(m_fifo)] = a;\n"
+"\t}"
+
+#. type: Plain text
+#: ../help/help.E.txt:31
+#, no-wrap
+msgid "Another method <code>get</code> will be used by the slave to retrieve the orders. This method returns the order to be executed. If the list is empty, <code>null</code> will be returned and the robot must wait for more orders. Otherwise the first order in the list must be returned and the remaining orders must be \"scrolled up\". As an array can not be \"shortened\" we use a temporary array <code>copy</code>:"
+msgstr "Otro método <code>get</code> será usado por el esclavo para recuperar las ordenes. Este método devuelve el ordén a ser ejecutado. Si la lista esta vacía, <code>null</code> será devuelto y el robot deberá esperar por más ordenes. De otra forma la primera orden de la lista será devuelta y las ordenes que queden serán \"desplazadas\". Como un array no puede ser \"acortado\" usaremos temporalmente un array <code>copy</code>:"
+
+#. type: Plain text
+#: ../help/help.E.txt:33
+#, no-wrap
+msgid "<c/><s/>\t<a cbot|synchro>synchronized</a> order get()"
+msgstr "<c/><s/>\t<a cbot|synchro>synchronized</a> order get()"
+
+#. type: Source code
+#: ../help/help.E.txt:34
+#, no-wrap
+msgid ""
+"\t{\n"
+"\t\tif ( sizeof(m_fifo) == 0 )  return null;\n"
+"\n"
+"\t\torder a = m_fifo[0];\n"
+"\t\torder copy[] = null;\n"
+"\t\tfor ( int i=1 ; i<sizeof(m_fifo) ; i++ )\n"
+"\t\t{\n"
+"\t\t\tcopy[i-1] = m_fifo[i];\n"
+"\t\t}\n"
+"\t\tm_fifo = copy;\n"
+"\t\treturn a;\n"
+"\t}"
+msgstr ""
+"\t{\n"
+"\t\tif ( sizeof(m_fifo) == 0 )  return null;\n"
+"\n"
+"\t\torder a = m_fifo[0];\n"
+"\t\torder copy[] = null;\n"
+"\t\tfor ( int i=1 ; i<sizeof(m_fifo) ; i++ )\n"
+"\t\t{\n"
+"\t\t\tcopy[i-1] = m_fifo[i];\n"
+"\t\t}\n"
+"\t\tm_fifo = copy;\n"
+"\t\treturn a;\n"
+"\t}"
+
+#. type: Plain text
+#: ../help/help.E.txt:47
+#, no-wrap
+msgid "The main program of the slave contains an instance of the class <code>exchange</code> called <code>list</code>. We put () after the word <code>list</code> in order to create an instance of the class <code>exchange</code>."
+msgstr "El programa principal del esclavo contiene una instancia de la clase <code>exchange</code> llamada <code>list</code>. Colocamos () tras la palabra <code>list</code> para crear una insntacia de la clase<code>exchange</code>."
+
+#. type: Plain text
+#: ../help/help.E.txt:49
+#, no-wrap
+msgid "<c/><s/><a cbot|extern>extern</a> void object::Slave5( )"
+msgstr "<c/><s/><a cbot|extern>extern</a> void object::Slave5( )"
+
+#. type: Source code
+#: ../help/help.E.txt:50
+#, no-wrap
+msgid ""
+"{\n"
+"\texchange list();\n"
+"\torder    todo;"
+msgstr ""
+"{\n"
+"\texchange list();\n"
+"\torder    todo;"
+
+#. type: Plain text
+#: ../help/help.E.txt:54
+#, no-wrap
+msgid "The outer <code>while</code> loop lasts for ever. The inner <code>while</code> loop waits for an order by using the <code>get</code> method of the <code>exchange</code> class. As soon as <code>get</code> returns a value different from <code>null</code>, the while loop stops."
+msgstr "El bucle externo <code>while</code> se mantiene para siempre. El bucle interno <code>while</code> espera por una orden para usar el método <code>get</code> de la clase <code>exchange</code>. Tan proton como <code>get</code> devuelve una valor diferente a <code>null</code>, el bucle se detiene."
+
+#. type: Plain text
+#: ../help/help.E.txt:56
+#, no-wrap
+msgid "<c/><s/>\t<a cbot|while>while</a> ( true )"
+msgstr "<c/><s/>\t<a cbot|while>while</a> ( true )"
+
+#. type: Source code
+#: ../help/help.E.txt:57
+#, no-wrap
+msgid ""
+"\t{\n"
+"\t\t<a cbot|while>while</a> ( true )\n"
+"\t\t{\n"
+"\t\t\ttodo = list.get();\n"
+"\t\t\tif ( todo != null )  break;\n"
+"\t\t\twait(1);\n"
+"\t\t}"
+msgstr ""
+"\t{\n"
+"\t\t<a cbot|while>while</a> ( true )\n"
+"\t\t{\n"
+"\t\t\ttodo = list.get();\n"
+"\t\t\tif ( todo != null )  break;\n"
+"\t\t\twait(1);\n"
+"\t\t}"
+
+#. type: Plain text
+#: ../help/help.E.txt:65
+#, no-wrap
+msgid "Now we have received the order in the <code>todo</code> variable. All we have to do is execute it:"
+msgstr "Ahora que hemos recibido la orden en la variable <code>todo</code>. Todo lo que hay que hacer es ejecutarla:"
+
+#. type: Plain text
+#: ../help/help.E.txt:67
+#, no-wrap
+msgid "<c/><s/>\t\tif ( todo.m_type == 1 )"
+msgstr "<c/><s/>\t\tif ( todo.m_type == 1 )"
+
+#. type: Source code
+#: ../help/help.E.txt:68
+#, no-wrap
+msgid ""
+"\t\t{\n"
+"\t\t\tmove(todo.m_param);\n"
+"\t\t}\n"
+"\t\telse if ( todo.m_type == 2 )\n"
+"\t\t{\n"
+"\t\t\tturn(todo.m_param);\n"
+"\t\t}\n"
+"\t\telse\n"
+"\t\t{\n"
+"\t\t\tmessage(\"Unknown order\");\n"
+"\t\t}\n"
+"\t}\n"
+"}"
+msgstr ""
+"\t\t{\n"
+"\t\t\tmove(todo.m_param);\n"
+"\t\t}\n"
+"\t\telse if ( todo.m_type == 2 )\n"
+"\t\t{\n"
+"\t\t\tturn(todo.m_param);\n"
+"\t\t}\n"
+"\t\telse\n"
+"\t\t{\n"
+"\t\t\tmessage(\"Orden desconocida\");\n"
+"\t\t}\n"
+"\t}\n"
+"}"
+
+#. type: \b; header
+#: ../help/help.E.txt:82
+#, no-wrap
+msgid "The master"
+msgstr "El maestro"
+
+#. type: Plain text
+#: ../help/help.E.txt:83
+#, no-wrap
+msgid "In the master we write a function called <code>SendOrder</code> which will send an order to the slave:"
+msgstr "Dentro del maestro escribimos una función llamada <code>SendOrder</code> que enviará una orden al esclavo:"
+
+#. type: Plain text
+#: ../help/help.E.txt:85
+#, no-wrap
+msgid "<c/><s/>void object::SendOrder(float order, float param)"
+msgstr "<c/><s/>void object::SendOrder(float order, float param)"
+
+#. type: Source code
+#: ../help/help.E.txt:86
+#, no-wrap
+msgid ""
+"{\n"
+"\texchange list();\n"
+"\torder    todo();\n"
+"\t\n"
+"\ttodo.m_type = order;\n"
+"\ttodo.m_param = param;\n"
+"\tlist.put(todo);\n"
+"}"
+msgstr ""
+"{\n"
+"\texchange list();\n"
+"\torder    todo();\n"
+"\t\n"
+"\ttodo.m_type = order;\n"
+"\ttodo.m_param = param;\n"
+"\tlist.put(todo);\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:95
+#, no-wrap
+msgid "Now the main program of the master is very simple:"
+msgstr "El programa principal del maestro es muy simple:"
+
+#. type: Plain text
+#: ../help/help.E.txt:97
+#, no-wrap
+msgid "<c/><s/>extern void object::Remote5( )"
+msgstr "<c/><s/>extern void object::Remote5( )"
+
+#. type: Source code
+#: ../help/help.E.txt:98
+#, no-wrap
+msgid ""
+"{\n"
+"\tSendOrder(1, 20);  // move(20);\n"
+"\tSendOrder(2, 90);  // turn(90);\n"
+"\tSendOrder(1, 20);  // move(20);\n"
+"\tSendOrder(2, 90);  // turn(90);\n"
+"\tSendOrder(1, 10);  // move(10);\n"
+"\tSendOrder(2, 90);  // turn(90);\n"
+"\tSendOrder(1, 10);  // move(10);\n"
+"\tSendOrder(2,-90);  // turn(-90);\n"
+"\tSendOrder(1, 10);  // move(10);\n"
+"}"
+msgstr ""
+"{\n"
+"\tSendOrder(1, 20);  // mover(20);\n"
+"\tSendOrder(2, 90);  // girar(90);\n"
+"\tSendOrder(1, 20);  // mover(20);\n"
+"\tSendOrder(2, 90);  // girar(90);\n"
+"\tSendOrder(1, 10);  // mover(10);\n"
+"\tSendOrder(2, 90);  // girar(90);\n"
+"\tSendOrder(1, 10);  // mover(10);\n"
+"\tSendOrder(2,-90);  // girar(-90);\n"
+"\tSendOrder(1, 10);  // mover(10);\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:110
+#, no-wrap
+msgid "<format key><key help/></format> show these instruction at any time."
+msgstr "<format key><key help/></format> muestra estas instrucciones cuando quieras."
+
+#. type: \t; header
+#: ../help/help.E.txt:112
+#, no-wrap
+msgid "See also"
+msgstr "Vease tambien"
+
+#. type: Plain text
+#: ../help/help.E.txt:113
+#, no-wrap
+msgid "<a command>Controls</a> and <a cbot>programming</a>."
+msgstr "<a command>Controles</a> y <a cbot>programación</a>."
+
+#. type: Plain text
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "The two main actors of this exercise are:"
+msgstr "Los dos principales actores de este ejercicio son:"
+
+#. type: Plain text
+#: ../help/help.E.txt:19
+#, no-wrap
+msgid "A second <a cbot|class>class</a> <code>exchange</code> contains the mechanism for exchanging the orders. We declare a <code><a cbot|static>static</a></code> class member <code>m_fifo</code> which will contain the list of orders to be executed. The word <code>static</code> insures that the member <code>m_fifo</code> is shared between all instances of the <a cbot|class>class</a> exchange."
+msgstr "Una segunda <a cbot|class>clase</a> <code>exchange</code> contiene el mecanismo para intercambiar las ordenes. Declaramos un miembro de clase <code><a cbot|static>static</a></code> <code>m_fifo</code> que contendrá la lista de ordenes a ser ejecutadas. La palabra <code>static</code> asegura que el miembro <code>m_fifo</code> es compartido entre todas las instancias de la <a cbot|class>class</a> exchange."

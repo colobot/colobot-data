@@ -1,0 +1,151 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Flying Tower 2"
+msgstr "Torre Voladora 2"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "Program a flying tower that wastes less energy."
+msgstr "Programa una torre voladora que gaste menos energía."
+
+#. type: ScriptName-text
+#: ../scene.txt:3
+#, no-wrap
+msgid "Move"
+msgstr "Mover"
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "Objective"
+msgstr "Objetivo"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "Adapt the program <code>Tower1</code> in order to avoid wasting energy when shooting at ants that are out of range."
+msgstr "Adapta el programa <code>Torre1</code> para evitar gastar energía cuando dispares a hormigas que esten fuera de rango."
+
+#. type: \t; header
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "Program"
+msgstr "Programa"
+
+#. type: Plain text
+#: ../help/help.E.txt:5
+#, no-wrap
+msgid "The program <code>Tower1</code> shoots in the direction of the closest ant, even if it is still out of range:"
+msgstr "El programa <code>Torre1</code> dispara en la dirección de la hormiga cercana, aún cuando se encuentra fuera de rango:"
+
+#. type: Source code
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid ""
+"extern void object::Tour1()\n"
+"{\n"
+"\tobject    item;\n"
+"\t\n"
+"\tjet(0.2);\n"
+"\twhile(position.z < 20)\n"
+"\t{\n"
+"\t\twait(0.2);\n"
+"\t}\n"
+"\tjet(0);\n"
+"\t\n"
+"\twhile(true)\n"
+"\t{\n"
+"\t\titem = radar(AlienAnt);\n"
+"\t\tturn(direction(item.position));\n"
+"\t\tfire(1);\n"
+"\t}\n"
+"}"
+msgstr ""
+"extern void object::Torre1()\n"
+"{\n"
+"\tobject    objeto;\n"
+"\t\n"
+"\tjet(0.2);\n"
+"\twhile(position.z < 20)\n"
+"\t{\n"
+"\t\twait(0.2);\n"
+"\t}\n"
+"\tjet(0);\n"
+"\t\n"
+"\twhile(true)\n"
+"\t{\n"
+"\t\tobjeto = radar(AlienAnt);\n"
+"\t\tturn(direction(objeto.position));\n"
+"\t\tfire(1);\n"
+"\t}\n"
+"}"
+
+#. type: Plain text
+#: ../help/help.E.txt:26
+#, no-wrap
+msgid "If the bot must perform the same task than before with only a <a object|power>regular power cell</a>, you can insert a loop that waits until the ant is close enough, i.e. until the ant is at less than 40 meters. Only one burst will be needed for every ant then."
+msgstr "Si el bot debe ejecutar la misma tarea que antes con solo una <a object|power>batería regular</a>, puedes insertar un bucle que espera hasta que la hormiga este suficientemente cerca, por ejemplo hasta que la hormiga este a menos de 40 metros. Solo una ráfaga será necesaria para cada hormiga."
+
+#. type: Plain text
+#: ../help/help.E.txt:28
+#, no-wrap
+msgid "You can give the instruction <code><a cbot|radar()>radar</a></code> more parameters (numbers) indicating where the radar should look for the ants. For example <c/>radar(AlienAnt,0,360,0,40);<n/> will only look for ants that are closer than 40 meters. The two first numbers tell the radar to search in all directions, the two last numbers tell the radar to detect only ants that are at a distance between 0 and 40 meters. If no ant is found that is closer than 40 meters, the instruction <code><a cbot|radar()>radar</a></code> returns the value <code>null</code>. We can then write a conditional loop similar to the one written in the last exercise that waits as long as there is no ant closer than 40 meters:"
+msgstr "Puedes pasar a la instrucción <code><a cbot|radar()>radar</a></code> más parámetros (números) indicando donde el radar debe buscar las hormigas. Por ejemplo <c/>radar(AlienAnt,0,360,0,40);<n/> buscará las hormigas que esten a menos de 40 metros. Los dos primeros números le dicen al radar que busque en todas las direcciones, los dos últimos números le dicen al radar que detecte solo las hormigas que se encuentran entre un distancia de 0 y 40 metros. Si no se encuentra una hormiga a menos de 40 metros, la instrucción <code><a cbot|radar()>radar</a></code> devuelve el valor <code>null</code>. Podemos escribir un bucle condicional similar al escrito en el último ejercicio que espera hasta que no encuentre una hormiga a menos de 40 metros:"
+
+#. type: Source code
+#: ../help/help.E.txt:30
+#, no-wrap
+msgid ""
+"\t\twhile (radar(AlienAnt, 0, 360, 0, 40) == null)\n"
+"\t\t{\n"
+"\t\t\twait(0.2);\n"
+"\t\t}"
+msgstr ""
+"\t\twhile (radar(AlienAnt, 0, 360, 0, 40) == null)\n"
+"\t\t{\n"
+"\t\t\twait(0.2);\n"
+"\t\t}"
+
+#. type: Plain text
+#: ../help/help.E.txt:35
+#, no-wrap
+msgid "Notice that two equal signs \"==\" are needed to perform a comparison of equality."
+msgstr "Ten en cuento que dos signos iguales \"==\" son necesarios para ejecutar una comparación de igualdad."
+
+#. type: \t; header
+#: ../help/help.E.txt:39
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:40
+#, no-wrap
+msgid "<a cbot>Programming</a>, <a cbot|type>types</a> and <a cbot|category>categories</a>."
+msgstr "<a cbot>Programación</a>, <a cbot|type>tipos</a> y <a cbot|category>categorías</a>."
+
+#. type: Plain text
+#: ../help/help.E.txt:37
+#, no-wrap
+msgid "Just insert these lines before the instruction <c/>fire(1);<n/>, and the bot will wait before shooting until the ant is closer than 40 meters. Like this a regular power cell is enough to kill all ants. "
+msgstr "Solo inserta estas lineas antes de la instrucción <c/>fire(1);<n/> y el bot esperará hasta que la hormiga se encuentre a una distancia menor de 40 metros. Así una batería normal será capaz de matar todas las hormigas."

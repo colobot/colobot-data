@@ -1,0 +1,199 @@
+# SOME DESCRIPTIVE TITLE
+# Copyright (C) YEAR Free Software Foundation, Inc.
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+# 
+#, fuzzy
+msgid ""
+msgstr ""
+"Project-Id-Version: PACKAGE VERSION\n"
+"POT-Creation-Date: DATE\n"
+"PO-Revision-Date: YEAR-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+"Language: \n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+#. type: Title-text
+#: ../scene.txt:1
+#, no-wrap
+msgid "Uranium"
+msgstr "Uranio"
+
+#. type: Resume-text
+#: ../scene.txt:2
+#, no-wrap
+msgid "An attempt to retrieve some uranium ore."
+msgstr "Un intento de recuperar mineral de uranio."
+
+#. type: \b; header
+#: ../help/help.E.txt:1
+#, no-wrap
+msgid "From Mission Control"
+msgstr "De Control de Misión"
+
+#. type: Plain text
+#: ../help/help.E.txt:2
+#, no-wrap
+msgid "The observation satellite has detected a chunk of <a object|uranore>uranium ore</a> on the summit of the main mountain. You need to bring it back to your spaceship."
+msgstr "El satélite de observación ha detectado un trozo de <a object|uranore>min. de uranio</a> en la cima de la montaña principal. Necesitas traerlo de vuelta a tu nave espacial."
+
+#. type: Plain text
+#: ../help/help.E.txt:4
+#, no-wrap
+msgid "<format key><key help/></format> allows you to review these instructions at all times on your personal SatCom <button 63/>."
+msgstr "<format key><key help/></format> te permite revisar estas instrucciones en cualquier momento de tu SatCom personal <button 63/>."
+
+#. type: \t; header
+#: ../help/help.E.txt:6 ../help/soluce.E.txt:21
+#, no-wrap
+msgid "See also"
+msgstr "Véase también"
+
+#. type: Plain text
+#: ../help/help.E.txt:7
+#, no-wrap
+msgid "<a command>Controls</a> and <a cbot>CBOT Language</a>"
+msgstr "<a command>Controles</a> y <a cbot>Lenguaje CBOT</a>"
+
+#. type: \b; header
+#: ../help/report.E.txt:1
+#, no-wrap
+msgid "Satellite Report"
+msgstr "Informe de Satélite"
+
+#. type: Plain text
+#: ../help/report.E.txt:2
+#, no-wrap
+msgid "Currently in a geo-stationary orbit of Saari."
+msgstr "Actualmente en órbita geoestacionaria sobre Saari."
+
+#. type: Source code
+#: ../help/report.E.txt:4
+#, no-wrap
+msgid "-> SURFACE<c/>"
+msgstr "-> SUPERFICIE<c/>"
+
+#. type: Plain text
+#: ../help/report.E.txt:5
+#, no-wrap
+msgid ""
+"\\tab;Temperature:      41.3C\n"
+"\\tab;Atmosphere:       CO2, oxygen, nitrogen\n"
+"\\tab;Wind:             2.3 mps\n"
+"\\tab;Titanium ore:     none\n"
+"\\tab;Uranium ore:      some (mountain summit)"
+msgstr ""
+"\\tab;Temperatura:      41.3C\n"
+"\\tab;Atmósfera:        CO2, oxígeno, nitrógeno\n"
+"\\tab;Viento:           2.3 mps\n"
+"\\tab;Min. Titanio:     ninguno\n"
+"\\tab;Min. Uranio:      alguno (cima de montaña)"
+
+#. type: Source code
+#: ../help/report.E.txt:11
+#, no-wrap
+msgid "-> SUBSOIL<c/>"
+msgstr "-> SUBSUELO<c/>"
+
+#. type: Plain text
+#: ../help/report.E.txt:12
+#, no-wrap
+msgid ""
+"\\tab;Energy source:    everywhere\n"
+"\\tab;Titanium ore:     none\n"
+"\\tab;Uranium ore:      none"
+msgstr ""
+"\\tab;Fuente de Energía:   por todos lados\n"
+"\\tab;Min. Titanio:        ninguno\n"
+"\\tab;Min. Uranio:         ninguno"
+
+#. type: Source code
+#: ../help/report.E.txt:16
+#, no-wrap
+msgid "-> ADDITIONAL INFORMATION<c/>"
+msgstr "-> INFORMACIÓN ADICIONAL<c/>"
+
+#. type: Plain text
+#: ../help/report.E.txt:17
+#, no-wrap
+msgid ""
+"\\tab;Detected:         reusable derelicts \n"
+"\\tab;Detected:         giant ants\n"
+"\\tab;  - Danger:       not immediate"
+msgstr ""
+"\\tab;Detectado:        derelictos reutilizables \n"
+"\\tab;Detectado:        hormigas gigantes\n"
+"\\tab;  - Peligro:      no inmediatamente"
+
+#. type: \b; header
+#: ../help/soluce.E.txt:1
+#, no-wrap
+msgid "Walkthrough"
+msgstr "Guia"
+
+#. type: Bullet: '1)'
+#: ../help/soluce.E.txt:2
+#, no-wrap
+msgid "You'll find a <a object|titan>titanium cube</a> left in a smashed up bot factory. Use it to build a <a object|station>power station</a>."
+msgstr "Encontrarás un <a object|titan>cubo de titanio</a> dejado junto a una fábrica de bots dañada. Úsalo para construir una <a object|station>estación de recarga</a>."
+
+#. type: Bullet: '2)'
+#: ../help/soluce.E.txt:4
+#, no-wrap
+msgid "The <a object|botrecy>recycler</a> is designed to convert derelicts back into usable titanium cubes."
+msgstr "El <a object|botrecy>reciclador</a> esta diseñado para convertir derelictos en útiles cubos de titanio."
+
+#. type: Bullet: '3)'
+#: ../help/soluce.E.txt:6
+#, no-wrap
+msgid "Build both a <a object|repair>repair center</a> and a <a object|radar>radar</a>."
+msgstr "Construye un <a object|repair>centro de reparación</a> y un <a object|radar>radar</a>."
+
+#. type: Bullet: '4)'
+#: ../help/soluce.E.txt:8
+#, no-wrap
+msgid "Recharge one of the <a object|power>power cells</a> available and power a <a object|botfj>winged shooter</a>."
+msgstr "Recarga una de las <a object|power>baterías</a> disponibles y pónsela a un <a object|botfj>tirador volador</a>."
+
+#. type: Bullet: '5)'
+#: ../help/soluce.E.txt:10
+#, no-wrap
+msgid "Eliminate all <a object|ant>ants</a>. Note that you should recharge and repair the shooter regularly. Check your levels."
+msgstr "Elimina todas las <a object|ant>hormigas</a>. Ten en cuenta que debes recargar y reparar al tirador regularmente. Comprueba su energía."
+
+#. type: Bullet: '6)'
+#: ../help/soluce.E.txt:12
+#, no-wrap
+msgid "Fully charge the <a object|botgr>grabber</a>'s power cell, then radio-control it to the summit..."
+msgstr "Recarga completamente la batería del <a object|botgr>cargador</a>, y contrólalo hasta la cima..."
+
+#. type: Plain text
+#: ../help/soluce.E.txt:13
+#, no-wrap
+msgid ""
+"      a) Access the first level by ramp on west;\n"
+"      b) On first level travel east to find second ramp;\n"
+"      c) On second level travel south to find third ramp;\n"
+"      d) On third level travel west for access to summit;\n"
+"...then, with the chunk, straight back to the spaceship by the most direct route so as to save the remaining power."
+msgstr ""
+"      a) Accede al primer nivel de la rampa del oeste;\n"
+"      b) En el primer nivel viaja hacia el este para encontrar la segunda rampa;\n"
+"      c) En el segundo nivel viaja al sur para encontrar la tercera rampa;\n"
+"      d) En el tercer nivel viaja al oeste para acceder a la cima;\n"
+"...a continuación, con el trozo, vuelve a la nave espacial por la ruta más directa para guardar el resto de la batería."
+
+#. type: Bullet: '7)'
+#: ../help/soluce.E.txt:19
+#, no-wrap
+msgid "Climb aboard the ship yourself and take off."
+msgstr "Sube a tu nave por ti mismo y despega."
+
+#. type: Plain text
+#: ../help/soluce.E.txt:22
+#, no-wrap
+msgid "<a command>Controls</a>"
+msgstr "<a command>Controles</a>"
